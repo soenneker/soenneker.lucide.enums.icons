@@ -642,9 +642,17 @@ public enum LucideIcon
     /// </summary>
     Barrel,
     /// <summary>
+    /// Represents the baseball value.
+    /// </summary>
+    Baseball,
+    /// <summary>
     /// Represents the baseline value.
     /// </summary>
     Baseline,
+    /// <summary>
+    /// Represents the basketball value.
+    /// </summary>
+    Basketball,
     /// <summary>
     /// Represents the bath value.
     /// </summary>
@@ -677,6 +685,10 @@ public enum LucideIcon
     /// Represents the battery plus value.
     /// </summary>
     BatteryPlus,
+    /// <summary>
+    /// Represents the beach ball value.
+    /// </summary>
+    BeachBall,
     /// <summary>
     /// Represents the beaker value.
     /// </summary>
@@ -1021,6 +1033,10 @@ public enum LucideIcon
     /// Represents the bowl chopsticks value.
     /// </summary>
     BowlChopsticks,
+    /// <summary>
+    /// Represents the bowling value.
+    /// </summary>
+    Bowling,
     /// <summary>
     /// Represents the box value.
     /// </summary>
@@ -3442,6 +3458,14 @@ public enum LucideIcon
     /// </summary>
     Folders,
     /// <summary>
+    /// Represents the football value.
+    /// </summary>
+    Football,
+    /// <summary>
+    /// Represents the football helmet value.
+    /// </summary>
+    FootballHelmet,
+    /// <summary>
     /// Represents the footprints value.
     /// </summary>
     Footprints,
@@ -3673,6 +3697,10 @@ public enum LucideIcon
     /// Represents the goal value.
     /// </summary>
     Goal,
+    /// <summary>
+    /// Represents the golf ball value.
+    /// </summary>
+    GolfBall,
     /// <summary>
     /// Represents the gpu value.
     /// </summary>
@@ -4025,6 +4053,10 @@ public enum LucideIcon
     /// Represents the ice cream cone value.
     /// </summary>
     IceCreamCone,
+    /// <summary>
+    /// Represents the ice skate value.
+    /// </summary>
+    IceSkate,
     /// <summary>
     /// Represents the id card value.
     /// </summary>
@@ -6602,6 +6634,10 @@ public enum LucideIcon
     /// </summary>
     Shuffle,
     /// <summary>
+    /// Represents the shuttlecock value.
+    /// </summary>
+    Shuttlecock,
+    /// <summary>
     /// Represents the sigma value.
     /// </summary>
     Sigma,
@@ -7594,6 +7630,10 @@ public enum LucideIcon
     /// </summary>
     TableRowsSplit,
     /// <summary>
+    /// Represents the table tennis value.
+    /// </summary>
+    TableTennis,
+    /// <summary>
     /// Represents the tablet value.
     /// </summary>
     Tablet,
@@ -7653,6 +7693,10 @@ public enum LucideIcon
     /// Represents the telescope value.
     /// </summary>
     Telescope,
+    /// <summary>
+    /// Represents the tennis ball value.
+    /// </summary>
+    TennisBall,
     /// <summary>
     /// Represents the tent value.
     /// </summary>
