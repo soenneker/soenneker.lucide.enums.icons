@@ -18,10 +18,6 @@ public enum LucideIcon
     /// </summary>
     ALargeSmall,
     /// <summary>
-    /// Represents the accessibility value.
-    /// </summary>
-    Accessibility,
-    /// <summary>
     /// Represents the activity value.
     /// </summary>
     Activity,
@@ -202,6 +198,10 @@ public enum LucideIcon
     /// </summary>
     AppWindowMacPlus,
     /// <summary>
+    /// Represents the app window mac x value.
+    /// </summary>
+    AppWindowMacX,
+    /// <summary>
     /// Represents the app window minus value.
     /// </summary>
     AppWindowMinus,
@@ -209,6 +209,10 @@ public enum LucideIcon
     /// Represents the app window plus value.
     /// </summary>
     AppWindowPlus,
+    /// <summary>
+    /// Represents the app window x value.
+    /// </summary>
+    AppWindowX,
     /// <summary>
     /// Represents the apple value.
     /// </summary>
@@ -785,10 +789,6 @@ public enum LucideIcon
     /// Represents the biceps flexed value.
     /// </summary>
     BicepsFlexed,
-    /// <summary>
-    /// Represents the bike value.
-    /// </summary>
-    Bike,
     /// <summary>
     /// Represents the binary value.
     /// </summary>
@@ -1982,6 +1982,10 @@ public enum LucideIcon
     /// </summary>
     CircleLetterZ,
     /// <summary>
+    /// Represents the circle list value.
+    /// </summary>
+    CircleList,
+    /// <summary>
     /// Represents the circle minus value.
     /// </summary>
     CircleMinus,
@@ -2693,6 +2697,10 @@ public enum LucideIcon
     /// Represents the disc album value.
     /// </summary>
     DiscAlbum,
+    /// <summary>
+    /// Represents the display port value.
+    /// </summary>
+    DisplayPort,
     /// <summary>
     /// Represents the divide value.
     /// </summary>
@@ -4530,13 +4538,29 @@ public enum LucideIcon
     /// </summary>
     Link,
     /// <summary>
-    /// Represents the link2 value.
+    /// Represents the link broken value.
     /// </summary>
-    Link2,
+    LinkBroken,
     /// <summary>
-    /// Represents the link2 off value.
+    /// Represents the link horizontal value.
     /// </summary>
-    Link2Off,
+    LinkHorizontal,
+    /// <summary>
+    /// Represents the link horizontal broken value.
+    /// </summary>
+    LinkHorizontalBroken,
+    /// <summary>
+    /// Represents the link horizontal off value.
+    /// </summary>
+    LinkHorizontalOff,
+    /// <summary>
+    /// Represents the link interlocked value.
+    /// </summary>
+    LinkInterlocked,
+    /// <summary>
+    /// Represents the link off value.
+    /// </summary>
+    LinkOff,
     /// <summary>
     /// Represents the list value.
     /// </summary>
@@ -5682,9 +5706,61 @@ public enum LucideIcon
     /// </summary>
     PerfumeBottle,
     /// <summary>
-    /// Represents the person standing value.
+    /// Represents the person value.
     /// </summary>
-    PersonStanding,
+    Person,
+    /// <summary>
+    /// Represents the person arms spread value.
+    /// </summary>
+    PersonArmsSpread,
+    /// <summary>
+    /// Represents the person cycling value.
+    /// </summary>
+    PersonCycling,
+    /// <summary>
+    /// Represents the person ellipse value.
+    /// </summary>
+    PersonEllipse,
+    /// <summary>
+    /// Represents the person height value.
+    /// </summary>
+    PersonHeight,
+    /// <summary>
+    /// Represents the person running value.
+    /// </summary>
+    PersonRunning,
+    /// <summary>
+    /// Represents the person sitting value.
+    /// </summary>
+    PersonSitting,
+    /// <summary>
+    /// Represents the person swimming value.
+    /// </summary>
+    PersonSwimming,
+    /// <summary>
+    /// Represents the person walking value.
+    /// </summary>
+    PersonWalking,
+    /// <summary>
+    /// Represents the person walking cane value.
+    /// </summary>
+    PersonWalkingCane,
+    /// <summary>
+    /// Represents the person walking stick value.
+    /// </summary>
+    PersonWalkingStick,
+    /// <summary>
+    /// Represents the person wheelchair value.
+    /// </summary>
+    PersonWheelchair,
+    /// <summary>
+    /// Represents the person wheelchair mobility value.
+    /// </summary>
+    PersonWheelchairMobility,
+    /// <summary>
+    /// Represents the persons holding hands value.
+    /// </summary>
+    PersonsHoldingHands,
     /// <summary>
     /// Represents the phi value.
     /// </summary>
@@ -7186,6 +7262,10 @@ public enum LucideIcon
     /// </summary>
     SquareLibrary,
     /// <summary>
+    /// Represents the square list value.
+    /// </summary>
+    SquareList,
+    /// <summary>
     /// Represents the square menu value.
     /// </summary>
     SquareMenu,
@@ -8089,14 +8169,6 @@ public enum LucideIcon
     /// Represents the university value.
     /// </summary>
     University,
-    /// <summary>
-    /// Represents the unlink value.
-    /// </summary>
-    Unlink,
-    /// <summary>
-    /// Represents the unlink2 value.
-    /// </summary>
-    Unlink2,
     /// <summary>
     /// Represents the unplug value.
     /// </summary>
