@@ -1162,6 +1162,14 @@ public enum LucideIcon
     /// </summary>
     BugPlay,
     /// <summary>
+    /// Represents the bug stop value.
+    /// </summary>
+    BugStop,
+    /// <summary>
+    /// Represents the bug x value.
+    /// </summary>
+    BugX,
+    /// <summary>
     /// Represents the building value.
     /// </summary>
     Building,
@@ -3766,6 +3774,18 @@ public enum LucideIcon
     /// </summary>
     Grid3X3Off,
     /// <summary>
+    /// Represents the grid lines value.
+    /// </summary>
+    GridLines,
+    /// <summary>
+    /// Represents the grid lines horizontal value.
+    /// </summary>
+    GridLinesHorizontal,
+    /// <summary>
+    /// Represents the grid lines vertical value.
+    /// </summary>
+    GridLinesVertical,
+    /// <summary>
     /// Represents the grip value.
     /// </summary>
     Grip,
@@ -3853,6 +3873,10 @@ public enum LucideIcon
     /// Represents the handle bottom right value.
     /// </summary>
     HandleBottomRight,
+    /// <summary>
+    /// Represents the hands folded value.
+    /// </summary>
+    HandsFolded,
     /// <summary>
     /// Represents the handshake value.
     /// </summary>
@@ -4045,6 +4069,10 @@ public enum LucideIcon
     /// Represents the house plus value.
     /// </summary>
     HousePlus,
+    /// <summary>
+    /// Represents the house plus center value.
+    /// </summary>
+    HousePlusCenter,
     /// <summary>
     /// Represents the house wifi value.
     /// </summary>
@@ -5346,17 +5374,17 @@ public enum LucideIcon
     /// </summary>
     Navigation,
     /// <summary>
-    /// Represents the navigation2 value.
-    /// </summary>
-    Navigation2,
-    /// <summary>
-    /// Represents the navigation2 off value.
-    /// </summary>
-    Navigation2Off,
-    /// <summary>
     /// Represents the navigation off value.
     /// </summary>
     NavigationOff,
+    /// <summary>
+    /// Represents the navigation vertical value.
+    /// </summary>
+    NavigationVertical,
+    /// <summary>
+    /// Represents the navigation vertical off value.
+    /// </summary>
+    NavigationVerticalOff,
     /// <summary>
     /// Represents the nepali rupee value.
     /// </summary>
@@ -6118,6 +6146,10 @@ public enum LucideIcon
     /// </summary>
     RectangleVertical,
     /// <summary>
+    /// Represents the rectangle vertical arrow down value.
+    /// </summary>
+    RectangleVerticalArrowDown,
+    /// <summary>
     /// Represents the recycle value.
     /// </summary>
     Recycle,
@@ -6489,6 +6521,10 @@ public enum LucideIcon
     /// Represents the search slash value.
     /// </summary>
     SearchSlash,
+    /// <summary>
+    /// Represents the search sparkles value.
+    /// </summary>
+    SearchSparkles,
     /// <summary>
     /// Represents the search x value.
     /// </summary>
@@ -7369,14 +7405,6 @@ public enum LucideIcon
     /// Represents the square sparkles value.
     /// </summary>
     SquareSparkles,
-    /// <summary>
-    /// Represents the square split horizontal value.
-    /// </summary>
-    SquareSplitHorizontal,
-    /// <summary>
-    /// Represents the square split vertical value.
-    /// </summary>
-    SquareSplitVertical,
     /// <summary>
     /// Represents the square square value.
     /// </summary>
@@ -8281,6 +8309,10 @@ public enum LucideIcon
     /// Represents the user round star value.
     /// </summary>
     UserRoundStar,
+    /// <summary>
+    /// Represents the user round stethoscope value.
+    /// </summary>
+    UserRoundStethoscope,
     /// <summary>
     /// Represents the user round x value.
     /// </summary>
