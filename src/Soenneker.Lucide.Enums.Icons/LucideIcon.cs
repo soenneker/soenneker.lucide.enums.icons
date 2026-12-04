@@ -1294,6 +1294,10 @@ public enum LucideIcon
     /// </summary>
     CalendarRange,
     /// <summary>
+    /// Represents the calendar rss value.
+    /// </summary>
+    CalendarRss,
+    /// <summary>
     /// Represents the calendar search value.
     /// </summary>
     CalendarSearch,
@@ -1313,6 +1317,14 @@ public enum LucideIcon
     /// Represents the calendars value.
     /// </summary>
     Calendars,
+    /// <summary>
+    /// Represents the camcorder value.
+    /// </summary>
+    Camcorder,
+    /// <summary>
+    /// Represents the camcorder off value.
+    /// </summary>
+    CamcorderOff,
     /// <summary>
     /// Represents the camera value.
     /// </summary>
@@ -4109,6 +4121,10 @@ public enum LucideIcon
     /// Represents the image down value.
     /// </summary>
     ImageDown,
+    /// <summary>
+    /// Represents the image exclamation point value.
+    /// </summary>
+    ImageExclamationPoint,
     /// <summary>
     /// Represents the image minus value.
     /// </summary>
