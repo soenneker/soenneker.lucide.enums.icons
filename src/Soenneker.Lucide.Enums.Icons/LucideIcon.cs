@@ -790,6 +790,10 @@ public enum LucideIcon
     /// </summary>
     BicepsFlexed,
     /// <summary>
+    /// Represents the big wave value.
+    /// </summary>
+    BigWave,
+    /// <summary>
     /// Represents the binary value.
     /// </summary>
     Binary,
@@ -4069,6 +4073,10 @@ public enum LucideIcon
     /// Represents the house cog value.
     /// </summary>
     HouseCog,
+    /// <summary>
+    /// Represents the house crack ground value.
+    /// </summary>
+    HouseCrackGround,
     /// <summary>
     /// Represents the house heart value.
     /// </summary>
@@ -8449,6 +8457,10 @@ public enum LucideIcon
     /// Represents the voicemail value.
     /// </summary>
     Voicemail,
+    /// <summary>
+    /// Represents the volcano value.
+    /// </summary>
+    Volcano,
     /// <summary>
     /// Represents the volleyball value.
     /// </summary>
