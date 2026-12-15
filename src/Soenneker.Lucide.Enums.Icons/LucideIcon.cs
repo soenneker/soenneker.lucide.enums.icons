@@ -1854,6 +1854,10 @@ public enum LucideIcon
     /// </summary>
     CircleDollarSign,
     /// <summary>
+    /// Represents the circle dollar sign off value.
+    /// </summary>
+    CircleDollarSignOff,
+    /// <summary>
     /// Represents the circle dot value.
     /// </summary>
     CircleDot,
@@ -2066,6 +2070,10 @@ public enum LucideIcon
     /// </summary>
     CircleSmall,
     /// <summary>
+    /// Represents the circle small off value.
+    /// </summary>
+    CircleSmallOff,
+    /// <summary>
     /// Represents the circle speed lines value.
     /// </summary>
     CircleSpeedLines,
@@ -2089,6 +2097,10 @@ public enum LucideIcon
     /// Represents the circle x value.
     /// </summary>
     CircleX,
+    /// <summary>
+    /// Represents the circles small value.
+    /// </summary>
+    CirclesSmall,
     /// <summary>
     /// Represents the circuit board value.
     /// </summary>
@@ -2245,6 +2257,10 @@ public enum LucideIcon
     /// Represents the clock plus value.
     /// </summary>
     ClockPlus,
+    /// <summary>
+    /// Represents the clock x value.
+    /// </summary>
+    ClockX,
     /// <summary>
     /// Represents the closed caption value.
     /// </summary>
@@ -2830,6 +2846,10 @@ public enum LucideIcon
     /// </summary>
     Drumstick,
     /// <summary>
+    /// Represents the duck value.
+    /// </summary>
+    Duck,
+    /// <summary>
     /// Represents the dumbbell value.
     /// </summary>
     Dumbbell,
@@ -3358,6 +3378,10 @@ public enum LucideIcon
     /// </summary>
     FolderBookmark,
     /// <summary>
+    /// Represents the folder box value.
+    /// </summary>
+    FolderBox,
+    /// <summary>
     /// Represents the folder check value.
     /// </summary>
     FolderCheck,
@@ -3845,6 +3869,10 @@ public enum LucideIcon
     /// Represents the hammer value.
     /// </summary>
     Hammer,
+    /// <summary>
+    /// Represents the hammer ball peen value.
+    /// </summary>
+    HammerBallPeen,
     /// <summary>
     /// Represents the hand value.
     /// </summary>
@@ -4401,6 +4429,10 @@ public enum LucideIcon
     /// Represents the leafy green value.
     /// </summary>
     LeafyGreen,
+    /// <summary>
+    /// Represents the leather value.
+    /// </summary>
+    Leather,
     /// <summary>
     /// Represents the lectern value.
     /// </summary>
@@ -6638,6 +6670,10 @@ public enum LucideIcon
     /// </summary>
     Shield,
     /// <summary>
+    /// Represents the shield arrow right enter value.
+    /// </summary>
+    ShieldArrowRightEnter,
+    /// <summary>
     /// Represents the shield ban value.
     /// </summary>
     ShieldBan,
@@ -7750,6 +7786,10 @@ public enum LucideIcon
     /// </summary>
     TableColumnsSplit,
     /// <summary>
+    /// Represents the table dictionary value.
+    /// </summary>
+    TableDictionary,
+    /// <summary>
     /// Represents the table of contents value.
     /// </summary>
     TableOfContents,
@@ -8146,6 +8186,10 @@ public enum LucideIcon
     /// </summary>
     Trophy,
     /// <summary>
+    /// Represents the trowel value.
+    /// </summary>
+    Trowel,
+    /// <summary>
     /// Represents the truck value.
     /// </summary>
     Truck,
@@ -8278,6 +8322,10 @@ public enum LucideIcon
     /// </summary>
     UserPlus,
     /// <summary>
+    /// Represents the user question mark value.
+    /// </summary>
+    UserQuestionMark,
+    /// <summary>
     /// Represents the user round value.
     /// </summary>
     UserRound,
@@ -8321,6 +8369,10 @@ public enum LucideIcon
     /// Represents the user round plus value.
     /// </summary>
     UserRoundPlus,
+    /// <summary>
+    /// Represents the user round question mark value.
+    /// </summary>
+    UserRoundQuestionMark,
     /// <summary>
     /// Represents the user round search value.
     /// </summary>
@@ -8513,6 +8565,10 @@ public enum LucideIcon
     /// Represents the wand sparkles value.
     /// </summary>
     WandSparkles,
+    /// <summary>
+    /// Represents the wardrobe value.
+    /// </summary>
+    Wardrobe,
     /// <summary>
     /// Represents the warehouse value.
     /// </summary>
