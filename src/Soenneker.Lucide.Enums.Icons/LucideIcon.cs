@@ -2886,6 +2886,10 @@ public enum LucideIcon
     /// </summary>
     Egg,
     /// <summary>
+    /// Represents the egg crack value.
+    /// </summary>
+    EggCrack,
+    /// <summary>
     /// Represents the egg fried value.
     /// </summary>
     EggFried,
