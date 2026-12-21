@@ -4338,6 +4338,14 @@ public enum LucideIcon
     /// </summary>
     LaptopMinimalCheck,
     /// <summary>
+    /// Represents the laptop minimal off value.
+    /// </summary>
+    LaptopMinimalOff,
+    /// <summary>
+    /// Represents the laptop minimal x value.
+    /// </summary>
+    LaptopMinimalX,
+    /// <summary>
     /// Represents the laser value.
     /// </summary>
     Laser,
@@ -4437,6 +4445,10 @@ public enum LucideIcon
     /// Represents the leather value.
     /// </summary>
     Leather,
+    /// <summary>
+    /// Represents the leather off value.
+    /// </summary>
+    LeatherOff,
     /// <summary>
     /// Represents the lectern value.
     /// </summary>
@@ -5714,6 +5726,10 @@ public enum LucideIcon
     /// </summary>
     Paperclip,
     /// <summary>
+    /// Represents the parallelogram value.
+    /// </summary>
+    Parallelogram,
+    /// <summary>
     /// Represents the parasol value.
     /// </summary>
     Parasol,
@@ -6577,6 +6593,10 @@ public enum LucideIcon
     /// Represents the search exclamation point value.
     /// </summary>
     SearchExclamationPoint,
+    /// <summary>
+    /// Represents the search plus value.
+    /// </summary>
+    SearchPlus,
     /// <summary>
     /// Represents the search slash value.
     /// </summary>
