@@ -554,6 +554,10 @@ public enum LucideIcon
     /// </summary>
     BadgeMinus,
     /// <summary>
+    /// Represents the badge off value.
+    /// </summary>
+    BadgeOff,
+    /// <summary>
     /// Represents the badge percent value.
     /// </summary>
     BadgePercent,
@@ -1262,9 +1266,21 @@ public enum LucideIcon
     /// </summary>
     CalendarCog,
     /// <summary>
+    /// Represents the calendar day first value.
+    /// </summary>
+    CalendarDayFirst,
+    /// <summary>
+    /// Represents the calendar day last value.
+    /// </summary>
+    CalendarDayLast,
+    /// <summary>
     /// Represents the calendar days value.
     /// </summary>
     CalendarDays,
+    /// <summary>
+    /// Represents the calendar dot value.
+    /// </summary>
+    CalendarDot,
     /// <summary>
     /// Represents the calendar fold value.
     /// </summary>
@@ -1390,9 +1406,17 @@ public enum LucideIcon
     /// </summary>
     CarFront,
     /// <summary>
+    /// Represents the car plug value.
+    /// </summary>
+    CarPlug,
+    /// <summary>
     /// Represents the car taxi front value.
     /// </summary>
     CarTaxiFront,
+    /// <summary>
+    /// Represents the car zap value.
+    /// </summary>
+    CarZap,
     /// <summary>
     /// Represents the caravan value.
     /// </summary>
@@ -7846,6 +7870,10 @@ public enum LucideIcon
     /// </summary>
     Tag,
     /// <summary>
+    /// Represents the tag cog value.
+    /// </summary>
+    TagCog,
+    /// <summary>
     /// Represents the tag plus value.
     /// </summary>
     TagPlus,
@@ -8313,6 +8341,10 @@ public enum LucideIcon
     /// Represents the user check value.
     /// </summary>
     UserCheck,
+    /// <summary>
+    /// Represents the user clock value.
+    /// </summary>
+    UserClock,
     /// <summary>
     /// Represents the user cog value.
     /// </summary>
