@@ -8190,6 +8190,10 @@ public enum LucideIcon
     /// </summary>
     TrashOff,
     /// <summary>
+    /// Represents the trash rotate ccw value.
+    /// </summary>
+    TrashRotateCcw,
+    /// <summary>
     /// Represents the tree deciduous value.
     /// </summary>
     TreeDeciduous,
@@ -8474,6 +8478,10 @@ public enum LucideIcon
     /// </summary>
     UsersCollaboration,
     /// <summary>
+    /// Represents the users plus value.
+    /// </summary>
+    UsersPlus,
+    /// <summary>
     /// Represents the users round value.
     /// </summary>
     UsersRound,
@@ -8481,6 +8489,10 @@ public enum LucideIcon
     /// Represents the users round collaboration value.
     /// </summary>
     UsersRoundCollaboration,
+    /// <summary>
+    /// Represents the users round plus value.
+    /// </summary>
+    UsersRoundPlus,
     /// <summary>
     /// Represents the utensils value.
     /// </summary>
