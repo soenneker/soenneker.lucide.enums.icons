@@ -426,6 +426,10 @@ public enum LucideIcon
     /// </summary>
     ArrowsFromAxisVertical,
     /// <summary>
+    /// Represents the arrows out vertical in horizontal value.
+    /// </summary>
+    ArrowsOutVerticalInHorizontal,
+    /// <summary>
     /// Represents the arrows to axis dashed horizontal value.
     /// </summary>
     ArrowsToAxisDashedHorizontal,
@@ -625,6 +629,10 @@ public enum LucideIcon
     /// Represents the banknote value.
     /// </summary>
     Banknote,
+    /// <summary>
+    /// Represents the banknote arrow bend up left value.
+    /// </summary>
+    BanknoteArrowBendUpLeft,
     /// <summary>
     /// Represents the banknote arrow down value.
     /// </summary>
@@ -2290,6 +2298,10 @@ public enum LucideIcon
     /// </summary>
     ClosedCaption,
     /// <summary>
+    /// Represents the clothes iron value.
+    /// </summary>
+    ClothesIron,
+    /// <summary>
     /// Represents the cloud value.
     /// </summary>
     Cloud,
@@ -3473,6 +3485,10 @@ public enum LucideIcon
     /// Represents the folder network value.
     /// </summary>
     FolderNetwork,
+    /// <summary>
+    /// Represents the folder off value.
+    /// </summary>
+    FolderOff,
     /// <summary>
     /// Represents the folder open value.
     /// </summary>
@@ -5025,6 +5041,14 @@ public enum LucideIcon
     /// Represents the martini value.
     /// </summary>
     Martini,
+    /// <summary>
+    /// Represents the material roll value.
+    /// </summary>
+    MaterialRoll,
+    /// <summary>
+    /// Represents the material roll off value.
+    /// </summary>
+    MaterialRollOff,
     /// <summary>
     /// Represents the maximize value.
     /// </summary>
@@ -6942,6 +6966,10 @@ public enum LucideIcon
     /// </summary>
     SmartphoneCharging,
     /// <summary>
+    /// Represents the smartphone music value.
+    /// </summary>
+    SmartphoneMusic,
+    /// <summary>
     /// Represents the smartphone nfc value.
     /// </summary>
     SmartphoneNfc,
@@ -7986,6 +8014,10 @@ public enum LucideIcon
     /// </summary>
     TextInitial,
     /// <summary>
+    /// Represents the text margins value.
+    /// </summary>
+    TextMargins,
+    /// <summary>
     /// Represents the text pen value.
     /// </summary>
     TextPen,
@@ -8641,6 +8673,26 @@ public enum LucideIcon
     /// Represents the warehouse value.
     /// </summary>
     Warehouse,
+    /// <summary>
+    /// Represents the warehouse arrow down value.
+    /// </summary>
+    WarehouseArrowDown,
+    /// <summary>
+    /// Represents the warehouse arrow up value.
+    /// </summary>
+    WarehouseArrowUp,
+    /// <summary>
+    /// Represents the warehouse lock value.
+    /// </summary>
+    WarehouseLock,
+    /// <summary>
+    /// Represents the warehouse opened value.
+    /// </summary>
+    WarehouseOpened,
+    /// <summary>
+    /// Represents the warehouse plug value.
+    /// </summary>
+    WarehousePlug,
     /// <summary>
     /// Represents the warehouse waves value.
     /// </summary>
